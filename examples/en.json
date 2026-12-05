@@ -1,0 +1,12 @@
+{
+  "menu": {
+    "start": "Start",
+    "resume": "Resume"
+  },
+  "dialogue": [
+    {
+      "welcome": "Welcome, {player}. You have {count} coins.",
+      "hint": "Press {0} to open the map."
+    }
+  ]
+}
