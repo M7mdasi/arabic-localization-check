@@ -1,0 +1,11 @@
+{
+  "menu": {
+    "start": "ابدأ\u202e"
+  },
+  "dialogue": [
+    {
+      "welcome": "أهلًا، {player}.",
+      "hint": " "
+    }
+  ]
+}
